@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+aqi_model.json
+feature_importance_gain.png
+feature_importance_weight.png
+venv/
+.vscode/
